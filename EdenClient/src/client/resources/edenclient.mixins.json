@@ -13,6 +13,7 @@
     "ClientPacketListenerMixin",
     "ClientboundCustomPayloadPacketMixin",
     "FishingHookMixin",
+    "KeyboardHandlerMixin",
     "LevelRendererMixin",
     "LivingEntityMixin",
     "LocalPlayerMixin",
